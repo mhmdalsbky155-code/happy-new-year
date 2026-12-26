@@ -837,7 +837,7 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   $('loginSub').textContent = CONFIG.subtitle;
   $('hfr').src = IMG.heart;
   heartEl().style.setProperty('--mk', 'url("' + IMG.mask + '")');
-  $('hph').src = srcOf(CONFIG.photos[0]);
+  $('hph').src = srcOf(CONFIG.photos[1]);
   $('hph').addEventListener('error', function () { this.remove(); });
 
   const h1 = $('loginTitle'), nm = $('loginSub');
