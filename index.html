@@ -734,6 +734,7 @@ e.textContent=JSON.stringify(o);})();
     <!-- the story button -->
     <div class="story-zone">
       <button class="story-btn" id="storyBtn" type="button">story</button>
+      <div class="story-brand" id="storyBrand" style="display:none"></div>
       
     </div>
 
@@ -1085,7 +1086,7 @@ function buildPage() {
   $('treeTitle').textContent = CONFIG.treeTitle;
   $('treeSub').textContent = CONFIG.treeSub;
   $('doneMsg').textContent = CONFIG.doneMsg;
-  $('storyBrand').textContent = CONFIG.brand;
+  var _sb = document.getElementById('storyBrand'); if (_sb) { _sb.textContent = CONFIG.brand; _sb.style.display = 'none'; }
   $('pcard').addEventListener('click', function () { $('pcard').classList.remove('on'); });
 }
 
