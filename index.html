@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#EDDBC3">
 <title>happy new year 🎄</title>
 <style>
@@ -731,7 +734,7 @@ e.textContent=JSON.stringify(o);})();
     <!-- the story button -->
     <div class="story-zone">
       <button class="story-btn" id="storyBtn" type="button">story</button>
-      <div class="story-brand" id="storyBrand">lovelyy.721</div>
+      
     </div>
 
   </div>
@@ -1307,6 +1310,7 @@ function boot() {
     var field = form.querySelector('input');
     if (!field || field.value.trim() !== CONFIG.password) return;
     window.music().start();
+    try { if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen({navigationUI:'hide'}).catch(function(){}); } catch(e) {}
   }, true);
 })();
 </script>
